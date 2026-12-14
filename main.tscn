@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ctqufaupqb7b5"]
+
+[ext_resource type="Texture2D" uid="uid://dxw5nt4qh3ce0" path="res://cat.svg" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://p6uf6s3e6pef" path="res://cat.gd" id="2_0xm2m"]
+
+[node name="Node2D" type="Node2D" unique_id=180956089]
+
+[node name="Cat" type="Sprite2D" parent="." unique_id=1335815683]
+position = Vector2(532, 235)
+texture = ExtResource("1_ig7tw")
+script = ExtResource("2_0xm2m")
+
+[node name="Label" type="Label" parent="." unique_id=1793049628]
+offset_left = 66.0
+offset_top = 41.0
+offset_right = 285.0
+offset_bottom = 204.0
+theme_override_font_sizes/font_size = 32
+text = "Trust:0"
